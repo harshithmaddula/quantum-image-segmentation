@@ -1,4 +1,4 @@
-# T2: QHED on BSDS500 validation
+# Table 2: QHED edge detection on BSDS500 (T2) validation
 
 This run uses the first 30 validation images in sorted filename order, center-cropped to 256x256. The `FULL RUN` label means all 30 requested images, not the entire BSDS500 validation split. Ground-truth boundary maps are center-cropped without interpolation.
 Baseline tuning used 200 BSDS500 training images only; see `baseline_tuning.json` for the grid and chosen parameters.

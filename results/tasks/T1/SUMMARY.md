@@ -1,4 +1,4 @@
-# T1: Qiskit NEQR resource table
+# NEQR image encoding (T1): Qiskit resource table
 
 ## Settings
 

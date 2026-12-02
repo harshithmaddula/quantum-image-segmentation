@@ -1,6 +1,6 @@
-# Table 3: T3 Segmentation Metrics
+# Table 3: QAOA MaxCut segmentation on USC-SIPI (T3) metrics
 
-Pixel masks are formed by expanding each superpixel label to 128x128. Binary label orientation is aligned against the exact MaxCut partition by choosing the orientation with higher pixel accuracy. Exact metrics are therefore 1.000 by construction. QAOA uses the saved independent final-sample mode bitstring; Otsu thresholds each superpixel mean with the image-level Otsu threshold.
+For QAOA MaxCut segmentation on USC-SIPI (T3), pixel masks are formed by expanding each superpixel label to 128x128. Binary label orientation is aligned against the exact MaxCut partition by choosing the orientation with higher pixel accuracy. Exact metrics are therefore 1.000 by construction. QAOA uses the saved independent final-sample mode bitstring; Otsu thresholds each superpixel mean with the image-level Otsu threshold.
 Depth selection uses the exact statevector expected MaxCut objective evaluated at each saved best parameter vector, not the final sample. The accepted CSV did not persist the optimizer's stochastic best objective, so this is a deterministic objective reconstruction; no COBYLA optimization was rerun. Means and standard deviations are across 39 images (population SD).
 
 Triplets are IoU / Dice / PixelAcc. QAOA/Otsu is the per-metric ratio.

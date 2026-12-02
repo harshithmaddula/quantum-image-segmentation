@@ -1,4 +1,4 @@
-# T2 Results Summary
+# QHED edge detection on BSDS500 (T2) Results Summary
 
 ## Scope
 

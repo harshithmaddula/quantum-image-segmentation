@@ -1,4 +1,4 @@
-# Table 1: NEQR circuit resources
+# Table 1: NEQR image encoding (T1) circuit resources
 
 | Image | Size | Qubits | Gates (u+cx) | Depth |
 |---|---:|---:|---:|---:|

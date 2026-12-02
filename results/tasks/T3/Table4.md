@@ -1,6 +1,6 @@
-# Table 4: T3 Depth and Runtime
+# Table 4: QAOA MaxCut segmentation on USC-SIPI (T3) depth and runtime
 
-Representative images are the first, middle, and last filenames in sorted order. Runtime is the recorded per-depth wall time, including transpilation, five optimizer restarts, and the final 4,096-shot sample; it is not kernel-only simulator time. CPU: Intel Core i5-12450H.
+For QAOA MaxCut segmentation on USC-SIPI (T3), representative images are the first, middle, and last filenames in sorted order. Runtime is the recorded per-depth wall time, including transpilation, five optimizer restarts, and the final 4,096-shot sample; it is not kernel-only simulator time. CPU: Intel Core i5-12450H.
 
 | Image | p | Parameters (gamma; beta) | Transpiled depth | Wall time (s) | IoU* | Dice* |
 |---|---:|---|---:|---:|---:|---:|

@@ -1,4 +1,4 @@
-# T3 Full-Run Summary
+# QAOA MaxCut segmentation on USC-SIPI (T3) Full-Run Summary
 
 The accepted run contains 39 sorted USC-SIPI TIFF images and 156 successful image/depth rows. Each result uses K=16 SLIC superpixels, five COBYLA restarts per depth, 4,096 optimization shots per evaluation, and a separate 4,096-shot final sample.
 
